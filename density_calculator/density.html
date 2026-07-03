@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Density Calculator</title>
+    <link rel="stylesheet" href="density.css">
+    <link rel="icon" href="Formula-for-density.png">
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="docker mass">
+                <label>Mass</label>
+                <div>
+                    <input type="text" placeholder="mass" id="massField">
+                    <select id="massUnits">
+                        <option value="" disabled selected hidden>Mass Unit</option>
+                        <option value="1">Kg</option>
+                        <option value="2">gm</option>
+                    </select>
+                </div>
+            </div>
+    
+            <div class="docker volume">
+                <label>Volume</label>
+                <div>
+                    <input type="text" placeholder="volume" id="volumeField">
+                    <select id="massUnits">
+                        <option value="" disabled selected hidden>Volume Unit</option>
+                        <option value="1">m3</option>
+                        <option value="2">cm3</option>
+                        <option value="2">l(liter)</option>
+                        <option value="2">ml(milliliter)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <div class="result">
+            <p id="result">Auto Calculation</p>
+        </div>
+    </div>
+    <script src="density.js"></script>
+</body>
+</html>
