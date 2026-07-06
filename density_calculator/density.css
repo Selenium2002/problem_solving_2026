@@ -1,58 +1,60 @@
-body{
-    background: #000;
-    color: #fff;
-}
-
-.container{
-    width: 100%;
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     height: 100vh;
-    padding: 30px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-    .result{
-        display: flex;
-        align-self: center;
-        #result{
-            font-size: 30px;
-            border: #448108 3px solid;
-            padding: 10px 15px;
-            border-radius: 5px;
-            outline: 1px solid rgb(214, 230, 214);
-            box-shadow: 0 0 15px 3px rgba(75, 250, 0, 0.6);
-        }
-    }
+    margin: 0;
 }
-.content{
-    display: flex;
-    justify-content: space-around;
-    .docker{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-        input{
-            border: none;
-            outline: none;
-            border-radius: 15px 0 15px 0;
-            padding: 10px 15px;
-            font-size: 22px;
-        }
-        input:focus{
-            scale: 1.1;
-            transition: 0.5s;
-        }
-        select{
-            padding: 10px 15px;
-            border: none;
-            outline: none;
-            border-radius: 10px;
-            margin-left: 10px;
-            background-color: rgb(214, 238, 221);
-            color: #1f1313;
-            font-size: 15px;
-        }
-    }
+.calculator {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 320px;
 }
-label{
-    font-size: 25px;
+h2 {
+    margin-top: 0;
+    color: #333;
+    text-align: center;
+}
+.input-group {
+    margin-bottom: 15px;
+}
+label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666;
+    font-size: 14px;
+}
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #218838;
+}
+.result {
+    margin-top: 20px;
+    padding: 10px;
+    background: #e9ecef;
+    border-radius: 4px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+    display: none;
 }

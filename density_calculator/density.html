@@ -8,38 +8,32 @@
     <link rel="icon" href="Formula-for-density.png">
 </head>
 <body>
-    <div class="container">
-        <div class="content">
-            <div class="docker mass">
-                <label>Mass</label>
-                <div>
-                    <input type="text" placeholder="mass" id="massField">
-                    <select id="massUnits">
-                        <option value="" disabled selected hidden>Mass Unit</option>
-                        <option value="1">Kg</option>
-                        <option value="2">gm</option>
-                    </select>
-                </div>
-            </div>
-    
-            <div class="docker volume">
-                <label>Volume</label>
-                <div>
-                    <input type="text" placeholder="volume" id="volumeField">
-                    <select id="massUnits">
-                        <option value="" disabled selected hidden>Volume Unit</option>
-                        <option value="1">m3</option>
-                        <option value="2">cm3</option>
-                        <option value="2">l(liter)</option>
-                        <option value="2">ml(milliliter)</option>
-                    </select>
-                </div>
-            </div>
+    <div class="calculator">
+        <h2>Density Calculator</h2>
+        
+        <div class="input-group">
+            <label for="mass">Mass</label>
+            <input type="number" id="mass" placeholder="Enter mass" step="any" required>
         </div>
         
-        <div class="result">
-            <p id="result">Auto Calculation</p>
+        <div class="input-group">
+            <label for="volume">Volume</label>
+            <input type="number" id="volume" placeholder="Enter volume" step="any" required>
         </div>
+        
+        <div class="input-group">
+            <label for="unit">Density Unit</label>
+            <select id="unit">
+                <option value="g/cm³">g/cm³</option>
+                <option value="kg/m³">kg/m³</option>
+                <option value="g/mL">g/mL</option>
+                <option value="lb/ft³">lb/ft³</option>
+            </select>
+        </div>
+        
+        <button onclick="calculateDensity()">Calculate</button>
+        
+        <div id="result" class="result"></div>
     </div>
     <script src="density.js"></script>
 </body>

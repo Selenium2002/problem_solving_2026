@@ -1,32 +1,49 @@
-const massFileld = document.querySelector("#massField");
-const volumeFileld = document.querySelector("#volumeField");
-const calculation = document.querySelector("#result");
+function calculateDensity() {
+    const mass = parseFloat(document.getElementById('mass').value);
+    const volume = parseFloat(document.getElementById('volume').value);
+    const unit = document.getElementById('unit').value;
+    const resultDiv = document.getElementById('result');
 
+    if (isNaN(mass) || isNaN(volume)) {
+        resultDiv.style.display = 'block';
+        resultDiv.style.backgroundColor = '#f8d7da';
+        resultDiv.style.color = '#721c24';
+        resultDiv.innerText = 'Not empty';
+        return;
+    }
 
+    if (volume < 0 || mass < 0) {
+        resultDiv.style.display = 'block';
+        resultDiv.style.backgroundColor = '#f8d7da';
+        resultDiv.style.color = '#721c24';
+        resultDiv.innerText = 'Not negative';
+        return;
+    }
 
-massFileld.addEventListener('input', (e) => {
+    if (volume === 0) {
+        resultDiv.style.display = 'block';
+        resultDiv.style.backgroundColor = '#f8d7da';
+        resultDiv.style.color = '#721c24';
+        resultDiv.innerText = 'Non-zero';
+        return;
+    }
 
-});
+    
+    
+    
+    
+    const density = mass / volume;
+    
+    if (density > 1000000) {
+        resultDiv.style.display = 'block';
+        resultDiv.style.backgroundColor = '#f8d7da';
+        resultDiv.style.color = '#721c24';
+        resultDiv.innerText = 'Not more than 1 million';
+        return;
+    }
 
-switch (massFileld.value || volumeFileld.value){
-    case "":
-        console.log("Not empty");
-        break;
-    case "0":
-        console.log("Non-zero");
-        break;
-    case (massFileld.value < 0 || volumeFileld.value < 0):
-        console.log("Not negative");
-        break;
-    case (massFileld.value > 1000000 || volumeFileld.value > 1000000):
-        console.log("Not more than 1 million");
-        break;
-        default:
-            console.log(massFileld.value || volumeFileld.value);  
+    resultDiv.style.display = 'block';
+    resultDiv.style.backgroundColor = '#e9ecef';
+    resultDiv.style.color = '#333';
+    resultDiv.innerText = `Density = ${density.toFixed(4)} ${unit}`;
 }
-// Not empty
-// Non-zero
-// Not negative
-// Not more than 1 million
-// Numeric only
-// Decimal values accepted
