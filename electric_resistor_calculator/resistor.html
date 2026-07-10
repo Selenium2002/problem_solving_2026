@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,102 +8,41 @@
     <link rel="stylesheet" href="resistor.css">
     <link rel="icon" href="resistor_calculator_image.webp">
 </head>
+
 <body>
-    <div id="container">
+    <div class="container">
         <div class="content">
-            <div class="box first_band">
-                <label>First Band Color</label>
-                <select id="firstBandColor">
-                    <option value="" disabled selected hidden>first band color</option>
-                    <option value="black">black</option>
-                    <option value="brown">brown</option>
-                    <option value="red">red</option>
-                    <option value="orange">orange</option>
-                    <option value="yellow">yellow</option>
-                    <option value="green">green</option>
-                    <option value="blue">blue</option>
-                    <option value="violet">violet</option>
-                    <option value="grey">grey</option>
-                    <option value="white">white</option>
-                </select>
-            </div>
+            <label>First Band</label>
+            <select id="firstBand"></select>    
+        </div>
+
+        <div class="content">
+            <label>Second Band</label>
+            <select id="secondBand"></select>    
+        </div>
+        
+        <div class="content">
+            <label>Multiplier</label>
+            <select id="multiplier"></select>
+        </div>
     
-            <div class="box second_band">    
-                <label>Second Band Color</label>
-                <select id="secondBandColor">
-                    <option value="" disabled selected hidden>second band color</option>
-                    <option value="black">black</option>
-                    <option value="brown">brown</option>
-                    <option value="red">red</option>
-                    <option value="orange">orange</option>
-                    <option value="yellow">yellow</option>
-                    <option value="green">green</option>
-                    <option value="blue">blue</option>
-                    <option value="violet">violet</option>
-                    <option value="grey">grey</option>
-                    <option value="white">white</option>
-                </select>
-            </div>
-        
-            <div class="box multiplier_color">
-                <label>Multiplier Color</label>
-                <select id="multiplier">
-                    <option value="" disabled selected hidden>multiplier</option>
-                    <option value="black">black</option>
-                    <option value="brown">brown</option>
-                    <option value="red">red</option>
-                    <option value="orange">orange</option>
-                    <option value="yellow">yellow</option>
-                    <option value="green">green</option>
-                    <option value="blue">blue</option>
-                    <option value="violet">violet</option>
-                    <option value="grey">grey</option>
-                    <option value="white">white</option>
-                    <option value="gold">gold</option>
-                    <option value="silver">silver</option>
-                </select>
-            </div>
-            
-            <div class="box tolerance_color">
-                <label>Tolerance Color</label>
- 
-                <select id="toleranceColor">
-                    <option value="" disabled selected hidden>tolerance color</option>
-                    <option value="brown">brown</option>
-                    <option value="red">red</option>
-                    <option value="orange">orange</option>
-                    <option value="yellow">yellow</option>
-                    <option value="green">green</option>
-                    <option value="blue">blue</option>
-                    <option value="violet">violet</option>
-                    <option value="grey">grey</option>
-                </select>
-            </div>
+        <div class="content">
+            <label>Tolerance</label>
+            <select id="tolerance"></select>
         </div>
-        
-        
-        <div class="calc-btn">
-            <button id="clacBtn">Calculate</button>
-        </div>
-
-        <div class="result">
-            <div class="res_val res_value">
-                <label>Resistor Value</label>
-                <input type="text" placeholder="resistor value" id="resistorValue">
-            </div>
-
-            <div class="res_val upper_value">
-                <label>Upper Resistor Value</label>
-                <input type="text" placeholder="upper resistor value" id="upperResVal">
-            </div>
-            
-            <div class="res_val lower_value">
-                <label>Lower Resistor Value</label>
-                <input type="text" placeholder="lower Resistor value" id="lowerResVal">
-            </div>
-        </div>
+    
+    
     </div>
 
+    <button onclick="calculateResistor()">Calculate</button>
+
+    <div class="result">
+        <h3>Result</h3>
+        <p id="resistance"></p>
+        <p id="upper"></p>
+        <p id="lower"></p>
+    </div>
     <script src="resistor.js"></script>
 </body>
+
 </html>

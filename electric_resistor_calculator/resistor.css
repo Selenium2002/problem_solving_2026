@@ -1,76 +1,66 @@
 body {
-    background-color: #ccc;
-
-}
-
-#container{
-    padding: 30px 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 50px;
-    width: 100%;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    justify-content: center;
+    align-items: center;
     height: 100vh;
 }
 
-.content{
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
     display: flex;
-    justify-content: space-between;
-}
-label{
-    font-size: 22px;
-}
-
-.box{
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    select{
-        border: none;
-        outline: none;
-        border-radius: 10px;
-        padding: 5px 10px;
-        width: 105%;
-        font-size: 20px;
-    }
+    width: 100%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    justify-content: space-evenly;
 }
 
-.calc-btn{
-    display: flex;
-    justify-content: center;
-   button{
-        padding: 15px 20px;
-        font-size: 20px;
-        cursor: pointer;
-        background-color: aliceblue;
-        border: none;
-        border-radius: 10px;
-        width: 30%;
-        transition: .5s;
-    }
-    button:hover{
-        background-color: #f8baba;
-        letter-spacing: 2px;
-    }
-    button:focus{
-        background-color: #ec6b6b;
-    }
+
+h2 {
+    text-align: center;
 }
 
-.result{
+label {
+    margin-top: 15px;
+}
 
-    display: flex;
-    justify-content: space-around;
-    .res_val{
-        display: flex;
-        flex-direction: column;
+select{
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(150, 41, 41, 0.2);
+}
 
-        input{
-            outline: none;
-            padding: 5px;
-            border: none;
-            border-radius: 5px;
-            margin-top: 10px;
-            font-size: 18px;
-        }
-    }
+select,
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+button {
+    margin-top: 20px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+.result {
+    margin-top: 20px;
+    background: #eee;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.result p {
+    margin: 8px 0;
+    font-weight: bold;
 }
