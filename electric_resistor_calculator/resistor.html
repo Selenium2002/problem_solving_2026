@@ -10,28 +10,55 @@
 </head>
 
 <body>
-    <div class="container">
-        <div class="content">
-            <label>First Band</label>
-            <select id="firstBand"></select>    
+    <img src="resistor_image.jpg" alt="Resistor" class="resistor">
+
+
+    <div class="main">
+        
+        <div class="bands">
+            <label>Number of bands</label>
+            <select id="numberOfBands">
+                <option value="3band">3 Band</option>
+                <option value="4band">4 Band</option>
+                <option value="5band">5 Band</option>
+                <option value="6band">6 Band</option>
+            </select>    
+        </div>
+       
+
+        <div class="container">
+            <div class="content">
+                <label>First Band</label>
+                <select id="firstBand"></select>    
+            </div>
+    
+            <div class="content">
+                <label>Second Band</label>
+                <select id="secondBand"></select>    
+            </div>
+
+            <div class="content" id="thirdField">
+                <label>Third Band</label>
+                <select id="thirdBand"></select>    
+            </div>
+            
+            <div class="content" id="multiplierField">
+                <label>Multiplier</label>
+                <select id="multiplier"></select>
+            </div>
+        
+            <div class="content" id="toleranceField">
+                <label>Tolerance</label>
+                <select id="tolerance"></select>
+            </div>
+
+            <div class="content" id="temperatureField">
+                <label>Temperature Coefficient</label>
+                <select id="temperature"></select>
+            </div>
+
         </div>
 
-        <div class="content">
-            <label>Second Band</label>
-            <select id="secondBand"></select>    
-        </div>
-        
-        <div class="content">
-            <label>Multiplier</label>
-            <select id="multiplier"></select>
-        </div>
-    
-        <div class="content">
-            <label>Tolerance</label>
-            <select id="tolerance"></select>
-        </div>
-    
-    
     </div>
 
     <button onclick="calculateResistor()">Calculate</button>
@@ -41,6 +68,7 @@
         <p id="resistance"></p>
         <p id="upper"></p>
         <p id="lower"></p>
+        <p id="temp"></p>
     </div>
     <script src="resistor.js"></script>
 </body>
